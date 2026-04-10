@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <main class="card">
+            <header class="hero">
+                <div>
+                    <p class="eyebrow">Smart tip calculator</p>
+                    <h1>Tip Calculator</h1>
+                    <p class="subtitle">Calculate a fair tip quickly with polished controls and instant results.</p>
+                </div>
+                <span class="badge">Easy • Fast • Modern</span>
+            </header>
+
+            <section class="form-panel">
+                <label for="bill">Bill amount</label>
+                <div class="field-row">
+                    <span class="field-addon">$</span>
+                    <input type="number" id="bill" placeholder="100.00" min="0" step="0.01" />
+                </div>
+
+                <label for="tip">Tip percentage</label>
+                <div class="tip-options" role="group" aria-label="Tip percentage presets">
+                    <button type="button" class="tip-btn" data-tip="10">10%</button>
+                    <button type="button" class="tip-btn" data-tip="15">15%</button>
+                    <button type="button" class="tip-btn" data-tip="18">18%</button>
+                    <button type="button" class="tip-btn" data-tip="20">20%</button>
+                    <button type="button" class="tip-btn" data-tip="25">25%</button>
+                </div>
+
+                <div class="field-row">
+                    <input type="number" id="tip" placeholder="18" min="0" max="100" step="1" />
+                    <span class="field-addon">%</span>
+                </div>
+
+                <button id="calculate" class="primary-btn">Calculate total</button>
+            </section>
+
+            <section class="results-panel">
+                <div class="result-row">
+                    <span>Total tip</span>
+                    <strong id="tipAmount">$0.00</strong>
+                </div>
+                <div class="result-row accent">
+                    <span>Total amount</span>
+                    <strong id="total">$0.00</strong>
+                </div>
+            </section>
+
+            <p class="help-text">Choose a preset tip or enter your own value, then tap calculate.</p>
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
